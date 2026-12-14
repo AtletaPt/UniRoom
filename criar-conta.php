@@ -3,6 +3,9 @@ session_start();
 require __DIR__ . '/bd/ligacao.php';
 
 $erro = '';
+$nome = '';
+$email = '';
+$tipo_conta = 'estudante';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $tipo_conta = $_POST['tipo_conta'] ?? 'estudante';
@@ -12,9 +15,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $confirmar  = $_POST['confirmar_password'] ?? '';
 
     // 1. Validações básicas no servidor
-    if ($nome === '' || $email === '' || $password === '') {
+    if (!in_array($tipo_conta, ['estudante', 'senhorio'], true)) {
+    $erro = 'Tipo de conta inválido.';
+    } elseif ($nome === '' || $email === '' || $password === '') {
         $erro = 'Preenche todos os campos obrigatórios.';
-    } elseif ($password !== $confirmar) {
+    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $erro = 'O endereço de email não é válido.';
+    } elseif (!isset($_POST['termos'])) {
+    $erro = 'Tens de aceitar os Termos de Utilização e a Política de Privacidade.';
+        } elseif ($password !== $confirmar) {
         $erro = 'As palavras-passe não coincidem.';
     } elseif (
         strlen($password) < 8 ||
@@ -39,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt = $bd->prepare($sql);
             $stmt->execute([$nome, $email, $hash, $tipo_conta]);
 
-            // 4. Iniciar sessão automaticamente e redirecionar para o login ou index
+            // 4. redirecionar para o login ou index
             header('Location: entrar-uniroom.html?registado=1');
             exit;
         }
@@ -170,7 +179,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                   type="radio"
                   name="tipo_conta"
                   value="estudante"
-                  checked
+                  <?= $tipo_conta === 'estudante' ? 'checked' : '' ?>
                   class="peer sr-only"
                 />
                 <div
@@ -184,7 +193,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <input
                   type="radio"
                   name="tipo_conta"
-                  value="senhorio"
+                  value="senhorio" 
+                  <?= $tipo_conta === 'senhorio' ? 'checked' : '' ?>
                   class="peer sr-only"
                 />
                 <div
@@ -201,6 +211,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <label for="nome" class="text-sm font-medium">Nome completo</label>
             <input
               id="nome"
+              value="<?= htmlspecialchars($nome) ?>"
               name="nome"
               type="text"
               required
@@ -215,6 +226,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <label for="email" class="text-sm font-medium">Email</label>
             <input
               id="email"
+              value="<?= htmlspecialchars($email) ?>"
               name="email"
               type="email"
               required
