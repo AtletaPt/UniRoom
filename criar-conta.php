@@ -39,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt = $bd->prepare($sql);
             $stmt->execute([$nome, $email, $hash, $tipo_conta]);
 
-            // 4. Iniciar sessão automaticamente e redirecionar para o login ou home
+            // 4. Iniciar sessão automaticamente e redirecionar para o login ou index
             header('Location: entrar-uniroom.html?registado=1');
             exit;
         }
@@ -69,7 +69,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="home.html" class="flex items-baseline gap-2">
+        <a href="index.html" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
             >UniRoom</span
@@ -98,7 +98,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           >
             <li>
               <a
-                href="home.html"
+                href="index.html"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Início</a
               >
