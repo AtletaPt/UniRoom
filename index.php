@@ -23,7 +23,7 @@
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
             >UniRoom</span
@@ -53,35 +53,35 @@
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Inicio</a
+                >Início</a
               >
             </li>
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Pesquisar</a
               >
             </li>
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Anunciar</a
               >
             </li>
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Como funciona?</a
               >
             </li>
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium hover:bg-sky-800"
                 >Entrar</a
               >
@@ -110,7 +110,7 @@
 
             <!-- Barra de pesquisa -->
             <form
-              action="pesquisar.html"
+              action="pesquisar.php"
               method="get"
               class="w-full max-w-md flex items-center bg-white border border-slate-300 rounded shadow-sm focus-within:ring-2 focus-within:ring-sky-600"
             >
@@ -174,7 +174,7 @@
                 Coimbra
               </span>
 
-              <a href="quartos.html?id=quarto-1" class="block pt-7 h-full">
+              <a href="quartos.php?id=quarto-1" class="block pt-7 h-full">
                 <div
                   class="h-40 flex items-center justify-center bg-slate-100 text-sm text-slate-500 rounded-t-lg"
                 >
@@ -202,7 +202,7 @@
                 Coimbra
               </span>
 
-              <a href="quartos.html?id=estudio-1" class="block pt-7 h-full">
+              <a href="quartos.php?id=estudio-1" class="block pt-7 h-full">
                 <div
                   class="h-40 flex items-center justify-center bg-slate-100 text-sm text-slate-500 rounded-t-lg"
                 >
@@ -232,7 +232,7 @@
                 Aveiro
               </span>
 
-              <a href="quartos.html?id=quarto-2" class="block pt-7 h-full">
+              <a href="quartos.php?id=quarto-2" class="block pt-7 h-full">
                 <div
                   class="h-40 flex items-center justify-center bg-slate-100 text-sm text-slate-500 rounded-t-lg"
                 >
@@ -262,7 +262,7 @@
                 Faro
               </span>
 
-              <a href="quartos.html?id=quarto-3" class="block pt-7 h-full">
+              <a href="quartos.php?id=quarto-3" class="block pt-7 h-full">
                 <div
                   class="h-40 flex items-center justify-center bg-slate-100 text-sm text-slate-500 rounded-t-lg"
                 >
@@ -292,7 +292,7 @@
                 Porto
               </span>
 
-              <a href="quartos.html?id=estudio-2" class="block pt-7 h-full">
+              <a href="quartos.php?id=estudio-2" class="block pt-7 h-full">
                 <div
                   class="h-40 flex items-center justify-center bg-slate-100 text-sm text-slate-500 rounded-t-lg"
                 >
@@ -316,7 +316,7 @@
 
           <div class="flex justify-center mt-10">
             <a
-              href="pesquisar.html"
+              href="pesquisar.php"
               class="rounded-lg bg-sky-700 text-white font-semibold px-7 py-3 hover:bg-sky-800 transition-colors"
             >
               Ver mais
@@ -403,17 +403,17 @@
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Links rápidos</h3>
 
-            <a href="index.html" class="hover:text-sky-800">Início</a>
+            <a href="index.php" class="hover:text-sky-800">Início</a>
 
-            <a href="pesquisar.html" class="hover:text-sky-800">Pesquisar</a>
+            <a href="pesquisar.php" class="hover:text-sky-800">Pesquisar</a>
 
-            <a href="anunciar.html" class="hover:text-sky-800">Anunciar</a>
+            <a href="anunciar.php" class="hover:text-sky-800">Anunciar</a>
           </div>
 
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Contactos</h3>
 
-            <a href="contactos.html" class="hover:text-sky-800">
+            <a href="contactos.php" class="hover:text-sky-800">
               Contacte-nos
             </a>
 

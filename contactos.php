@@ -25,7 +25,7 @@
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
             >UniRoom</span
@@ -56,35 +56,35 @@
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Início</a
               >
             </li>
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Pesquisar</a
               >
             </li>
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Anunciar</a
               >
             </li>
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Como funciona?</a
               >
             </li>
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium hover:bg-sky-800"
                 >Entrar</a
               >
@@ -375,7 +375,7 @@
           </p>
 
           <a
-            href="como-funciona.html"
+            href="como-funciona.php"
             class="inline-flex rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors"
           >
             Consultar como funciona
@@ -395,15 +395,15 @@
 
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Links rápidos</h3>
-            <a href="index.html" class="hover:text-sky-800">Início</a>
-            <a href="pesquisar.html" class="hover:text-sky-800">Pesquisar</a>
-            <a href="anunciar.html" class="hover:text-sky-800">Anunciar</a>
+            <a href="index.php" class="hover:text-sky-800">Início</a>
+            <a href="pesquisar.php" class="hover:text-sky-800">Pesquisar</a>
+            <a href="anunciar.php" class="hover:text-sky-800">Anunciar</a>
           </div>
 
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Contactos</h3>
             <a
-              href="contactos.html"
+              href="contactos.php"
               aria-current="page"
               class="text-sky-800 font-semibold"
             >

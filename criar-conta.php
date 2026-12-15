@@ -49,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt->execute([$nome, $email, $hash, $tipo_conta]);
 
             // 4. redirecionar para o login ou index
-            header('Location: entrar-uniroom.html?registado=1');
+            header('Location: entrar-uniroom.php?registado=1');
             exit;
         }
     }
@@ -78,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
             >UniRoom</span
@@ -107,35 +107,35 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Início</a
               >
             </li>
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Pesquisar</a
               >
             </li>
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Anunciar</a
               >
             </li>
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Como funciona?</a
               >
             </li>
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium hover:bg-sky-800"
                 >Entrar</a
               >
@@ -353,7 +353,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <p class="text-center text-sm text-slate-600">
           Já tens conta?
           <a
-            href="entrar-uniroom.html"
+            href="entrar-uniroom.php"
             class="font-medium text-sky-700 hover:underline"
             >Iniciar sessão</a
           >

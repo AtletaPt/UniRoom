@@ -27,7 +27,7 @@
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
           >
@@ -62,7 +62,7 @@
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Início
@@ -71,7 +71,7 @@
 
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 aria-current="page"
                 class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium"
               >
@@ -81,7 +81,7 @@
 
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Anunciar
@@ -90,7 +90,7 @@
 
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Como funciona?
@@ -99,7 +99,7 @@
 
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Entrar
@@ -364,14 +364,14 @@
 
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Links rápidos</h3>
-            <a href="index.html" class="hover:text-sky-800">Início</a>
-            <a href="pesquisar.html" class="hover:text-sky-800">Pesquisar</a>
-            <a href="anunciar.html" class="hover:text-sky-800">Anunciar</a>
+            <a href="index.php" class="hover:text-sky-800">Início</a>
+            <a href="pesquisar.php" class="hover:text-sky-800">Pesquisar</a>
+            <a href="anunciar.php" class="hover:text-sky-800">Anunciar</a>
           </div>
 
           <div class="flex flex-col gap-2">
             <h3 class="font-semibold text-sm">Contactos</h3>
-            <a href="contactos.html" class="hover:text-sky-800">Contacte-nos</a>
+            <a href="contactos.php" class="hover:text-sky-800">Contacte-nos</a>
             <p>Todos os direitos reservados</p>
           </div>
 
@@ -558,7 +558,7 @@
 
         const link = document.createElement("a");
 
-        link.href = `quartos.html?id=${encodeURIComponent(alojamento.id)}`;
+        link.href = `quartos.php?id=${encodeURIComponent(alojamento.id)}`;
 
         link.className =
           "inline-flex justify-center rounded-lg bg-sky-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-800";

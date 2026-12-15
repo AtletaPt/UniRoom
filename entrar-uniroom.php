@@ -20,7 +20,7 @@
       <div
         class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
             >UniRoom</span
@@ -49,35 +49,35 @@
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Inicio</a
+                >Início</a
               >
             </li>
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Pesquisar</a
               >
             </li>
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Anunciar</a
               >
             </li>
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                 >Como funciona?</a
               >
             </li>
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium hover:bg-sky-800"
                 >Entrar</a
               >
@@ -98,9 +98,8 @@
           </h1>
         </div>
 
-        <!-- Mais tarde: action="login.php" method="post" com sessões PHP -->
         <form
-          action="#"
+          action="login.php"
           method="post"
           class="rounded-lg border border-slate-200 bg-white p-6 flex flex-col gap-4"
         >

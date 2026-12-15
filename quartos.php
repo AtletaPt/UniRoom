@@ -28,7 +28,7 @@
       <div
         class="mx-auto max-w-7xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
       >
-        <a href="index.html" class="flex items-baseline gap-2">
+        <a href="index.php" class="flex items-baseline gap-2">
           <span
             class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
           >
@@ -62,7 +62,7 @@
           >
             <li>
               <a
-                href="index.html"
+                href="index.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Início
@@ -71,7 +71,7 @@
 
             <li>
               <a
-                href="pesquisar.html"
+                href="pesquisar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Pesquisar
@@ -80,7 +80,7 @@
 
             <li>
               <a
-                href="anunciar.html"
+                href="anunciar.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Anunciar
@@ -89,7 +89,7 @@
 
             <li>
               <a
-                href="como-funciona.html"
+                href="como-funciona.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Como funciona?
@@ -98,7 +98,7 @@
 
             <li>
               <a
-                href="contactos.html"
+                href="contactos.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Contactos
@@ -107,7 +107,7 @@
 
             <li>
               <a
-                href="entrar-uniroom.html"
+                href="entrar-uniroom.php"
                 class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               >
                 Entrar
@@ -126,11 +126,11 @@
           aria-label="Trilho de navegação"
           class="mb-5 text-sm text-slate-500"
         >
-          <a href="index.html" class="hover:text-sky-700">Início</a>
+          <a href="index.php" class="hover:text-sky-700">Início</a>
 
           <span class="mx-2">/</span>
 
-          <a href="pesquisar.html" class="hover:text-sky-700">Pesquisar</a>
+          <a href="pesquisar.php" class="hover:text-sky-700">Pesquisar</a>
 
           <span class="mx-2">/</span>
 
@@ -615,7 +615,7 @@
             </div>
 
             <a
-              href="pesquisar.html"
+              href="pesquisar.php"
               class="text-sm font-semibold text-sky-700 hover:text-sky-900"
             >
               Ver todos os alojamentos →
@@ -627,7 +627,7 @@
             <article
               class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
             >
-              <a href="quartos.html?id=quarto-1" class="block">
+              <a href="quartos.php?id=quarto-1" class="block">
                 <img
                   src="imagens/quarto-1.1.webp"
                   alt="Quarto em Coimbra"
@@ -651,7 +651,7 @@
             <article
               class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
             >
-              <a href="quartos.html?id=estudio-1" class="block">
+              <a href="quartos.php?id=estudio-1" class="block">
                 <img
                   src="imagens/estudio-1.1.webp"
                   alt="Estúdio em Coimbra"
@@ -675,7 +675,7 @@
             <article
               class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
             >
-              <a href="quartos.html?id=quarto-2" class="block">
+              <a href="quartos.php?id=quarto-2" class="block">
                 <img
                   src="imagens/quarto-2.1.webp"
                   alt="Quarto em Aveiro"
@@ -686,7 +686,7 @@
                 <div class="p-4">
                   <p class="text-xs font-semibold text-sky-700">AVEIRO</p>
 
-                  <h3 class="mt-1 font-semibold">Quarto (T2)</h3>
+                  <h3 class="mt-1 font-semibold">Quarto (T4)</h3>
 
                   <p class="text-sm text-slate-500">Universidade de Aveiro</p>
 
@@ -699,7 +699,7 @@
             <article
               class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
             >
-              <a href="quartos.html?id=quarto-3" class="block">
+              <a href="quartos.php?id=quarto-3" class="block">
                 <img
                   src="imagens/quarto-3.1.webp"
                   alt="Quarto em Faro"
@@ -710,7 +710,7 @@
                 <div class="p-4">
                   <p class="text-xs font-semibold text-sky-700">FARO</p>
 
-                  <h3 class="mt-1 font-semibold">Quarto (T4)</h3>
+                  <h3 class="mt-1 font-semibold">Quarto (T2)</h3>
 
                   <p class="text-sm text-slate-500">Penha</p>
 
@@ -723,7 +723,7 @@
             <article
               class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
             >
-              <a href="quartos.html?id=estudio-2" class="block">
+              <a href="quartos.php?id=estudio-2" class="block">
                 <img
                   src="imagens/estudio-2.1.webp"
                   alt="Estúdio no Porto"
@@ -761,17 +761,17 @@
         <div class="flex flex-col gap-2">
           <h2 class="text-sm font-semibold">Links rápidos</h2>
 
-          <a href="index.html" class="hover:text-sky-800">Início</a>
+          <a href="index.php" class="hover:text-sky-800">Início</a>
 
-          <a href="pesquisar.html" class="hover:text-sky-800">Pesquisar</a>
+          <a href="pesquisar.php" class="hover:text-sky-800">Pesquisar</a>
 
-          <a href="anunciar.html" class="hover:text-sky-800">Anunciar</a>
+          <a href="anunciar.php" class="hover:text-sky-800">Anunciar</a>
         </div>
 
         <div class="flex flex-col gap-2">
           <h2 class="text-sm font-semibold">Contactos</h2>
 
-          <a href="contactos.html" class="hover:text-sky-800">Contacte-nos</a>
+          <a href="contactos.php" class="hover:text-sky-800">Contacte-nos</a>
 
           <p>Todos os direitos reservados</p>
         </div>
