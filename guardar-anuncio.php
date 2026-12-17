@@ -1,6 +1,6 @@
-
 <?php
 
+require_once __DIR__ . '/partials/sessao.php';
 require_once __DIR__ . '/bd/ligacao.php';
 require_once __DIR__ . '/bd/fotos.php';
 
@@ -9,6 +9,11 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: anunciar.php');
     exit;
 }
+if (!isset($_SESSION['utilizador_id'])) 
+    {
+        header('Location: entrar-uniroom.php'); 
+        exit;
+    }
 
 // Função para obter texto do formulário.
 function campoTexto(string $nome): string
@@ -132,7 +137,8 @@ try {
             duracao,
             nome_anunciante,
             email_anunciante,
-            telefone_anunciante
+            telefone_anunciante,
+            utilizador_id
         ) VALUES (
             :titulo,
             :tipo,
@@ -163,7 +169,8 @@ try {
             :duracao,
             :nome_anunciante,
             :email_anunciante,
-            :telefone_anunciante
+            :telefone_anunciante,
+            :utilizador_id
         )
     ";
 
@@ -205,7 +212,8 @@ try {
 
         ':nome_anunciante' => $nomeAnunciante,
         ':email_anunciante' => $emailAnunciante,
-        ':telefone_anunciante' => $telefoneAnunciante !== '' ? $telefoneAnunciante : null
+        ':telefone_anunciante' => $telefoneAnunciante !== '' ? $telefoneAnunciante : null,
+        ':utilizador_id' => $_SESSION['utilizador_id']
     ]);
 
     // Obter o ID do alojamento acabado de inserir.

@@ -338,5 +338,3 @@ function apagarFicheirosFoto(int $id): void
 
     }
 }
-
-?>

@@ -1,7 +1,6 @@
 <?php
 
-session_start();
-
+require_once __DIR__ . '/partials/sessao.php';
 require_once __DIR__ . '/bd/ligacao.php';
 
 // Só aceitar pedidos através de POST.
@@ -57,5 +56,6 @@ try {
 
 } catch (PDOException $erro) {
     http_response_code(500);
+    error_log($erro->getMessage());
     exit('Ocorreu um erro ao tentar iniciar sessão.');
 }

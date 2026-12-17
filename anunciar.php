@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/partials/sessao.php'; ?>
 <!doctype html>
 <html lang="pt-PT">
   <head>
@@ -22,92 +23,7 @@
     class="bg-slate-50 font-['IBM_Plex_Sans',sans-serif] text-slate-900 min-h-screen flex flex-col"
   >
     <!-- CABEÇALHO -->
-    <header
-      class="fixed top-0 left-0 w-full z-50 bg-white border-b border-slate-200 shadow-sm"
-    >
-      <div
-        class="mx-auto max-w-6xl px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3"
-      >
-        <a href="index.php" class="flex items-baseline gap-2">
-          <span
-            class="font-['Bricolage_Grotesque',sans-serif] text-2xl font-bold tracking-tight"
-            >UniRoom</span
-          >
-          <span
-            class="hidden sm:inline text-xs uppercase tracking-widest text-slate-500"
-            >encontra o teu quarto ideal</span
-          >
-        </a>
-
-        <button
-          type="button"
-          id="menu-botao"
-          aria-expanded="false"
-          aria-controls="menu-principal"
-          class="md:hidden rounded border border-slate-300 px-3 py-1.5 text-sm font-medium hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-600"
-        >
-          <span id="menu-icone" aria-hidden="true">☰</span> Menu
-        </button>
-
-        <nav
-          id="menu-principal"
-          aria-label="Principal"
-          class="hidden md:block w-full md:w-auto"
-        >
-          <ul
-            class="flex flex-col md:flex-row md:items-center gap-1 text-sm border-t border-slate-200 pt-3 md:border-0 md:pt-0"
-          >
-            <li>
-              <a
-                href="index.php"
-                class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Início</a
-              >
-            </li>
-
-            <li>
-              <a
-                href="pesquisar.php"
-                class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Pesquisar</a
-              >
-            </li>
-
-            <li>
-              <a
-                href="anunciar.php"
-                class="block rounded px-3 py-1.5 bg-sky-50 text-sky-700 font-medium"
-                >Anunciar</a
-              >
-            </li>
-
-            <li>
-              <a
-                href="como-funciona.php"
-                class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Como funciona?</a
-              >
-            </li>
-
-            <li>
-              <a
-                href="contactos.php"
-                class="block rounded px-3 py-1.5 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
-                >Contactos</a
-              >
-            </li>
-
-            <li>
-              <a
-                href="entrar-uniroom.php"
-                class="block rounded px-3 py-1.5 bg-sky-700 text-white font-medium hover:bg-sky-800"
-                >Entrar</a
-              >
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+    <?php $paginaAtiva = 'anunciar'; include __DIR__ . '/partials/cabecalho.php'; ?>
 
     <!-- CONTEÚDO PRINCIPAL -->
     <main class="flex-1 pt-24">
